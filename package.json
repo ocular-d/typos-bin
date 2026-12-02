@@ -1,7 +1,7 @@
 {
   "name": "@ocular-d/typos-bin",
-  "version": "1.52.2",
-  "typosVersion": "1.52.2",
+  "version": "1.53.0",
+  "typosVersion": "1.53.0",
   "description": "Binary wrapper for typos — a spell checker for source code",
   "type": "module",
   "engines": {
